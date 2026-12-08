@@ -1,0 +1,137 @@
+# RigCheck game database. Format:
+# game|id|title|year|genre|minGpu|minCpu|recGpu|recCpu|minRamGb|recRamGb|storageGb|ssdRecommended(1/0)
+# Requirement tiers are mapped to the closest GPU/CPU in db_hardware.txt (publisher-listed tiers, entered by hand,
+# approximate, NOT verified against the current store page). No FPS benchmarks are bundled.
+game|cyberpunk2077|Cyberpunk 2077|2020|Open World|gtx1060_6|i7_6700|rtx2060s|i7_12700k|12|16|70|1
+game|witcher3|The Witcher 3: Wild Hunt|2015|RPG|gtx660|i5_2500k|gtx770|i7_3770|6|8|35|0
+game|rdr2|Red Dead Redemption 2|2019|Open World|gtx770|i5_2500k|gtx1060_6|i7_4770|8|12|150|0
+game|gtav|Grand Theft Auto V|2015|Open World|gt9800|core2_q6600|gtx660|i5_3470|4|8|72|0
+game|eldenring|Elden Ring|2022|RPG|gtx1060_3|i5_8400|gtx1070|i7_8700|12|16|60|1
+game|bg3|Baldur's Gate 3|2023|RPG|gtx970|i5_4690|rtx2060s|i7_8700|8|16|150|1
+game|hogwarts|Hogwarts Legacy|2023|RPG|gtx960|i5_6500|gtx1080ti|i7_8700|16|16|85|1
+game|starfield|Starfield|2023|RPG|gtx1070ti|ryz5_2600|rx6800xt|ryz5_3600|16|16|125|1
+game|godofwar|God of War|2022|Action|gtx960|i5_2500k|gtx1060_6|i5_6600k|8|8|70|1
+game|hzd|Horizon Zero Dawn|2020|Open World|gtx780|i5_2500k|gtx1060_6|i7_4770|8|16|100|0
+game|spiderman|Marvel's Spider-Man Remastered|2022|Action|gtx950|i3_4130|gtx1060_6|i5_4460|8|16|75|1
+game|tlou1|The Last of Us Part I|2023|Action|gtx970|i7_4770|rtx2070s|i7_8700|16|16|100|1
+game|acvalhalla|Assassin's Creed Valhalla|2020|Open World|gtx960|i5_4460|gtx1080|i7_6700|8|8|50|0
+game|acodyssey|Assassin's Creed Odyssey|2018|Open World|gtx660|i5_2400|gtx970|i7_3770|8|8|46|0
+game|farcry6|Far Cry 6|2021|Open World|gtx960|i5_4460|gtx1070|i7_7700|8|16|60|1
+game|farcry5|Far Cry 5|2018|Open World|gtx660|i5_2400|gtx970|i7_4770|8|8|40|0
+game|dyinglight2|Dying Light 2 Stay Human|2022|Open World|gtx1050ti|i3_8100|rtx2060|i5_8400|8|16|60|1
+game|control|Control|2019|Action|gtx780|i5_4460|gtx1060_6|i5_7400|8|16|42|1
+game|deathstranding|Death Stranding|2020|Action|gtx1050|i5_3470|gtx1060_6|i7_3770|8|8|80|0
+game|remnant2|Remnant II|2023|Action|gtx1650|i5_7400|rtx2060|i7_7700|16|16|130|1
+game|alanwake2|Alan Wake 2|2023|Horror|rtx2060|i5_8400|rtx3070|i7_10700|16|16|90|1
+game|cs2|Counter-Strike 2|2023|Competitive|gtx750ti|i5_2500k|gtx1650|i5_8400|8|16|85|1
+game|valorant|Valorant|2020|Competitive|intel_hd4000|core2_e8400|gtx1050ti|i3_4130|4|4|30|0
+game|fortnite|Fortnite|2017|Competitive|intel_hd4000|i3_4130|gtx960|i5_7400|8|16|30|1
+game|apex|Apex Legends|2019|Competitive|gtx650ti|i3_4130|gtx970|i5_3470|6|8|56|0
+game|overwatch2|Overwatch 2|2022|Competitive|gtx660|i3_4130|gtx1060_3|i7_4770|6|8|50|0
+game|r6siege|Tom Clancy's Rainbow Six Siege|2015|Competitive|gtx650ti|i5_2400|gtx760|i5_2500k|6|8|61|0
+game|pubg|PUBG: Battlegrounds|2017|Competitive|gtx960|i5_4460|gtx1060_6|i5_6600k|8|16|40|1
+game|warzone|Call of Duty: Warzone|2020|Competitive|gtx960|i5_2500k|gtx1060_6|i7_6700|8|16|125|1
+game|codbo6|Call of Duty: Black Ops 6|2024|Shooter|gtx1650|i5_6600k|rtx3060|i7_8700k|12|16|100|1
+game|bf2042|Battlefield 2042|2021|Shooter|gtx1050ti|i5_6600k|rtx3060|i7_7700|8|16|100|1
+game|bf1|Battlefield 1|2016|Shooter|gtx660|i5_6600k|gtx1060_6|i7_4790|8|16|50|0
+game|bfv|Battlefield V|2018|Shooter|gtx660|i5_6600k|gtx1060_6|i7_4790|8|16|50|1
+game|haloinfinite|Halo Infinite|2021|Shooter|gtx1050ti|i5_4460|rtx2070|ryz7_3700x|8|16|50|1
+game|doometernal|DOOM Eternal|2020|Shooter|gtx970|i5_6600k|gtx1080|i7_6700|8|8|80|1
+game|doom2016|DOOM (2016)|2016|Shooter|gtx660|i5_2400|gtx970|i7_3770|8|8|55|0
+game|titanfall2|Titanfall 2|2016|Shooter|gtx660|i5_2400|gtx970|i5_4460|8|8|45|0
+game|rust|Rust|2018|Survival|gtx660|i7_3770|gtx980|i7_4790|10|16|20|1
+game|ark|ARK: Survival Evolved|2017|Survival|gtx660|i5_2400|gtx1060_6|i7_4770|8|16|60|1
+game|subnautica|Subnautica|2018|Survival|gtx650ti|i5_2400|gtx770|i5_3470|4|8|20|0
+game|valheim|Valheim|2021|Survival|gtx950|i5_2500k|gtx1060_3|i5_6500|8|16|1|0
+game|minecraft|Minecraft: Java Edition|2011|Survival|intel_hd4000|i3_4130|gtx760|i5_4460|4|8|1|0
+game|terraria|Terraria|2011|Indie|intel_hd4000|core2_e8400|intel_hd4600|i3_4130|2|4|1|0
+game|fh4|Forza Horizon 4|2018|Racing|gtx650ti|i3_4130|gtx970|i7_3770|8|12|100|0
+game|fh5|Forza Horizon 5|2021|Racing|gtx970|i5_4460|rx590|i5_8400|8|16|110|1
+game|fm2023|Forza Motorsport|2023|Racing|gtx1060_3|i5_8400|rtx2070|i7_8700|16|16|130|1
+game|nfsheat|Need for Speed Heat|2019|Racing|gtx760|i5_3470|gtx1060_6|i7_4790|8|8|50|0
+game|nfsunbound|Need for Speed Unbound|2022|Racing|gtx1050ti|i5_8400|gtx1660ti|i7_8700|8|16|50|1
+game|dirtrally2|DiRT Rally 2.0|2019|Racing|gtx650ti|i3_4130|gtx1060_3|i7_4770|8|16|50|0
+game|acc|Assetto Corsa Competizione|2019|Racing|gtx760|i5_4460|gtx1060_6|i7_6700|8|16|50|0
+game|f123|F1 23|2023|Racing|gtx1050ti|i5_6600k|rtx2060|i7_8700|8|16|80|1
+game|trackmania|Trackmania|2020|Racing|gtx750ti|i5_4460|gtx1060_3|i5_6500|8|16|5|0
+game|ets2|Euro Truck Simulator 2|2012|Simulation|intel_hd4000|core2_e8400|gtx760|i5_3470|4|6|4|0
+game|burnoutparadise|Burnout Paradise: The Ultimate Box|2009|Classic|gt9800|core2_e8400|gtx650ti|core2_q6600|2|4|6|0
+game|skyrimse|The Elder Scrolls V: Skyrim Special Edition|2016|RPG|gtx660|i5_2400|gtx780|i5_2500k|8|8|12|0
+game|fallout4|Fallout 4|2015|RPG|gtx650ti|i5_2400|gtx780|i7_3770|8|8|30|0
+game|falloutnv|Fallout: New Vegas|2010|Classic|gt9800|core2_e8400|gtx650ti|core2_q6600|2|4|10|0
+game|darksouls3|Dark Souls III|2016|RPG|gtx750ti|i3_4130|gtx970|i7_3770|8|8|25|0
+game|sekiro|Sekiro: Shadows Die Twice|2019|Action|gtx970|i3_4130|gtx970|i5_4460|4|8|25|0
+game|mhw|Monster Hunter: World|2018|Action|gtx760|i5_3470|gtx1060_3|i7_4770|8|8|48|0
+game|mhwilds|Monster Hunter Wilds|2025|Action|gtx1660s|i5_10400|rtx2070s|i5_11400|16|16|75|1
+game|persona3reload|Persona 3 Reload|2024|RPG|gtx1650|i5_4460|rtx2060|i5_8400|8|16|40|1
+game|dai|Dragon Age: Inquisition|2014|RPG|hd7870|i5_2400|gtx770|i5_3470|4|8|26|0
+game|mele|Mass Effect Legendary Edition|2021|RPG|gtx760|i5_3470|gtx1060_6|i5_6600k|8|16|120|0
+game|diablo4|Diablo IV|2023|RPG|gtx660|i5_2500k|gtx970|i5_4460|8|16|90|1
+game|poe|Path of Exile|2013|RPG|gtx650ti|i5_2400|gtx760|i5_3470|4|8|40|1
+game|divinity2|Divinity: Original Sin 2|2017|RPG|gtx650ti|i5_2400|gtx760|i5_3470|4|8|60|0
+game|kcd|Kingdom Come: Deliverance|2018|RPG|gtx660|i5_2400|gtx970|i7_3770|8|8|55|0
+game|dragonsdogma2|Dragon's Dogma 2|2024|RPG|gtx1060_6|i5_10400|rtx2060s|i7_10700|16|16|80|1
+game|blackmyth|Black Myth: Wukong|2024|Action|gtx1060_6|i5_8400|rtx2060|i7_9700k|16|16|130|1
+game|stalker2|S.T.A.L.K.E.R. 2: Heart of Chornobyl|2024|Shooter|gtx1060_6|i7_7700|rtx2070|ryz5_5600|16|16|150|1
+game|spacemarine2|Warhammer 40,000: Space Marine 2|2024|Shooter|gtx1060_6|i5_8400|rtx2060s|i7_10700|8|16|75|1
+game|helldivers2|Helldivers 2|2024|Shooter|gtx1050ti|i7_4790|rtx2060|ryz7_3700x|8|16|100|1
+game|palworld|Palworld|2024|Survival|gtx1050ti|i5_8400|rtx2060|i7_9700k|16|32|40|1
+game|lethalcompany|Lethal Company|2023|Indie|gtx750ti|i5_2500k|gtx1050ti|i5_4460|4|8|1|0
+game|phasmophobia|Phasmophobia|2020|Horror|gtx750ti|i5_2400|gtx1060_3|i5_6500|8|8|21|0
+game|re4remake|Resident Evil 4 (2023)|2023|Horror|gtx1050ti|i5_7400|gtx1070|i7_8700|8|16|60|1
+game|revillage|Resident Evil Village|2021|Horror|gtx1050ti|i5_7400|gtx1070|i7_8700|8|16|35|1
+game|deadspace|Dead Space (2023)|2023|Horror|gtx1060_6|i5_8400|rtx2070|ryz5_3600|16|16|50|1
+game|ghosttsushima|Ghost of Tsushima Director's Cut|2024|Action|gtx960|i5_3470|gtx1060_6|i5_6600k|8|16|75|1
+game|indianajones|Indiana Jones and the Great Circle|2024|Action|rtx2060|i7_10700|rtx3070|i7_12700k|16|32|130|1
+game|rocketleague|Rocket League|2015|Competitive|gtx760|i5_2500k|gtx1060_3|i5_6500|4|8|20|0
+game|fallguys|Fall Guys|2020|Competitive|intel_hd4600|i5_2400|gtx960|i5_4460|8|8|2|0
+game|amongus|Among Us|2018|Indie|intel_hd4000|core2_e8400|intel_hd4600|i3_4130|1|2|1|0
+game|hades|Hades|2020|Indie|intel_hd4000|core2_e8400|gtx750ti|i3_4130|4|8|15|0
+game|hollowknight|Hollow Knight|2017|Indie|intel_hd4000|core2_e8400|gtx750ti|i3_4130|4|8|9|0
+game|celeste|Celeste|2018|Indie|intel_hd4000|core2_e8400|intel_hd4600|i3_4130|2|4|1|0
+game|cuphead|Cuphead|2017|Indie|gtx650ti|core2_e8400|gtx750ti|i3_4130|3|4|4|0
+game|undertale|Undertale|2015|Indie|intel_hd4000|core2_e8400|intel_hd4600|i3_4130|2|2|1|0
+game|vampiresurvivors|Vampire Survivors|2022|Indie|intel_hd4000|core2_e8400|intel_hd4600|i3_4130|2|4|1|0
+game|davediver|Dave the Diver|2023|Indie|intel_hd4600|i3_4130|gtx750ti|i5_3470|4|8|3|0
+game|balatro|Balatro|2024|Indie|intel_hd4000|core2_e8400|intel_hd4600|i3_4130|2|4|1|0
+game|outerwilds|Outer Wilds|2019|Indie|gtx750ti|i5_2400|gtx970|i5_4460|8|8|6|0
+game|slaythespire|Slay the Spire|2019|Indie|intel_hd4000|core2_e8400|intel_hd4600|i3_4130|2|4|1|0
+game|riskofrain2|Risk of Rain 2|2020|Indie|gtx650ti|i3_4130|gtx960|i5_4460|4|8|4|0
+game|deadcells|Dead Cells|2018|Indie|intel_hd4000|core2_e8400|intel_hd4600|i3_4130|4|4|1|0
+game|discoelysium|Disco Elysium|2019|RPG|intel_hd4600|i3_4130|gtx750ti|i5_3470|4|8|20|0
+game|stray|Stray|2022|Indie|gtx1050ti|i5_4460|gtx1060_6|i5_8400|8|8|10|0
+game|sifu|Sifu|2022|Action|gtx960|i5_4460|gtx1060_6|i7_6700|8|16|20|1
+game|liesofp|Lies of P|2023|Action|gtx1050ti|i5_7400|gtx1660ti|i7_8700|8|16|50|1
+game|civ6|Sid Meier's Civilization VI|2016|Strategy|gtx650ti|i3_4130|gtx970|i5_4460|4|8|12|0
+game|totalwar_wh3|Total War: WARHAMMER III|2022|Strategy|gtx960|i5_4460|gtx1070|i7_7700|8|16|120|1
+game|aoe4|Age of Empires IV|2021|Strategy|gtx970|i5_4460|gtx1060_6|i7_6700|8|16|50|0
+game|cities1|Cities: Skylines|2015|Simulation|gtx750ti|i5_3470|gtx970|i7_3770|4|8|4|0
+game|cities2|Cities: Skylines II|2023|Simulation|gtx970|i5_6600k|rtx3080|ryz5_5600|8|16|60|1
+game|xcom2|XCOM 2|2016|Strategy|gtx660|i3_4130|gtx970|i5_4460|4|8|45|0
+game|starcraft2|StarCraft II|2010|Strategy|intel_hd4000|core2_e8400|gtx750ti|i5_2400|4|8|30|0
+game|factorio|Factorio|2020|Simulation|intel_hd4000|core2_e8400|gtx750ti|i5_4460|4|8|3|0
+game|anno1800|Anno 1800|2019|Strategy|gtx660|i5_3470|gtx1060_3|i7_4770|8|16|60|0
+game|msfs2020|Microsoft Flight Simulator|2020|Simulation|gtx770|i5_4460|gtx1080|i5_8400|8|16|150|1
+game|sims4|The Sims 4|2014|Simulation|intel_hd4000|i3_4130|gtx750ti|i5_3470|4|8|30|0
+game|planetzoo|Planet Zoo|2019|Simulation|gtx750ti|i5_4460|gtx1060_3|i7_6700|8|16|10|0
+game|ck3|Crusader Kings III|2020|Strategy|intel_hd4600|i3_4130|gtx960|i5_4460|4|8|7|0
+game|stellaris|Stellaris|2016|Strategy|intel_hd4600|i3_4130|gtx750ti|i5_4460|4|8|10|0
+game|fm24|Football Manager 2024|2023|Sports|intel_hd4000|i3_4130|gtx750ti|i5_4460|4|8|7|0
+game|eafc24|EA Sports FC 24|2023|Sports|gtx760|i5_6600k|gtx1060_6|i7_6700|8|12|100|1
+game|nba2k24|NBA 2K24|2023|Sports|gtx770|i5_4460|gtx1060_3|i7_4790|8|16|110|1
+game|halflife2|Half-Life 2|2004|Classic|intel_hd4000|core2_e8400|intel_hd4600|core2_e8400|1|2|6|0
+game|portal2|Portal 2|2011|Classic|gt9800|core2_e8400|gtx650ti|core2_q6600|2|4|8|0
+game|l4d2|Left 4 Dead 2|2009|Classic|intel_hd4000|core2_e8400|gtx650ti|core2_q6600|2|4|13|0
+game|tf2|Team Fortress 2|2007|Classic|intel_hd4000|core2_e8400|intel_hd4600|core2_q6600|1|2|15|0
+game|crysis|Crysis|2007|Classic|gt9800|core2_e8400|gtx650ti|core2_q6600|1|2|12|0
+game|gtasa|Grand Theft Auto: San Andreas|2005|Classic|intel_hd4000|core2_e8400|intel_hd4600|core2_e8400|1|2|5|0
+game|bioshock|BioShock|2007|Classic|gt9800|core2_e8400|gtx650ti|core2_q6600|1|2|8|0
+game|maxpayne3|Max Payne 3|2012|Classic|gt9800|core2_q6600|gtx650ti|i5_2400|2|4|35|0
+game|borderlands2|Borderlands 2|2012|Classic|gt9800|core2_e8400|gtx650ti|core2_q6600|2|4|13|0
+game|oblivion|The Elder Scrolls IV: Oblivion|2006|Classic|intel_hd4000|core2_e8400|gt9800|core2_q6600|1|2|5|0
+game|warframe|Warframe|2013|Shooter|gtx650ti|i3_4130|gtx970|i5_4460|4|8|50|0
+game|destiny2|Destiny 2|2017|Shooter|gtx660|i3_4130|gtx970|i5_4460|6|8|105|1
+game|tarkov|Escape from Tarkov|2017|Shooter|gtx660|i5_2400|gtx970|i7_4770|8|16|40|1
+game|genshin|Genshin Impact|2020|RPG|gt1030|i5_3470|gtx1060_3|i7_4770|8|16|30|0
+game|seaofthieves|Sea of Thieves|2018|Action|gtx650ti|i3_4130|gtx1060_3|i5_4460|4|8|60|0
+game|marvelrivals|Marvel Rivals|2024|Competitive|gtx1050ti|i5_8400|rtx2060|i5_10400|16|16|70|1

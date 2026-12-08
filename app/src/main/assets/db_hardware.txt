@@ -1,0 +1,188 @@
+# RigCheck hardware database. Format:
+# gpu|id|name|relativeScore|I(integrated) or D(dedicated)|vramGb
+# cpu|id|name|relativeGamingScore
+# GPU scores: relative 1080p gaming performance, GTX 1060 6GB = 100.
+# CPU scores: relative gaming performance, Core i5-10500 = 100.
+# Scores are approximate community-style averages compiled by hand, NOT measured by RigCheck.
+# Integrated GPU scores assume dual-channel memory.
+gpu|intel_hd4000|Intel HD Graphics 4000|4|I|1
+gpu|intel_hd4600|Intel HD Graphics 4600|6|I|1
+gpu|intel_hd530|Intel HD Graphics 530|8|I|1
+gpu|intel_uhd620|Intel UHD Graphics 620|9|I|1
+gpu|intel_uhd630|Intel UHD Graphics 630|12|I|1
+gpu|intel_uhd730|Intel UHD Graphics 730|14|I|1
+gpu|intel_uhd770|Intel UHD Graphics 770|18|I|1
+gpu|intel_irisxe|Intel Iris Xe Graphics (96 EU)|24|I|1
+gpu|amd_vega3|AMD Radeon Vega 3|10|I|1
+gpu|amd_vega8|AMD Radeon Vega 8|20|I|1
+gpu|amd_vega11|AMD Radeon Vega 11|26|I|1
+gpu|amd_660m|AMD Radeon 660M|32|I|1
+gpu|amd_680m|AMD Radeon 680M|42|I|1
+gpu|amd_780m|AMD Radeon 780M|55|I|1
+gpu|amd_raphael_igpu|AMD Radeon Graphics (Ryzen 7000 iGPU)|12|I|1
+gpu|gt9800|NVIDIA GeForce 9800 GT|6|D|1
+gpu|gt710|NVIDIA GeForce GT 710|5|D|1
+gpu|gt730|NVIDIA GeForce GT 730|8|D|2
+gpu|gt1030|NVIDIA GeForce GT 1030|20|D|2
+gpu|gtx650ti|NVIDIA GeForce GTX 650 Ti|25|D|1
+gpu|gtx660|NVIDIA GeForce GTX 660|32|D|2
+gpu|gtx750ti|NVIDIA GeForce GTX 750 Ti|33|D|2
+gpu|gtx760|NVIDIA GeForce GTX 760|42|D|2
+gpu|gtx770|NVIDIA GeForce GTX 770|48|D|2
+gpu|gtx780|NVIDIA GeForce GTX 780|58|D|3
+gpu|gtx950|NVIDIA GeForce GTX 950|42|D|2
+gpu|gtx960|NVIDIA GeForce GTX 960|50|D|2
+gpu|gtx970|NVIDIA GeForce GTX 970|75|D|4
+gpu|gtx980|NVIDIA GeForce GTX 980|90|D|4
+gpu|gtx980ti|NVIDIA GeForce GTX 980 Ti|120|D|6
+gpu|gtx1050|NVIDIA GeForce GTX 1050|38|D|2
+gpu|gtx1050ti|NVIDIA GeForce GTX 1050 Ti|48|D|4
+gpu|gtx1060_3|NVIDIA GeForce GTX 1060 3GB|85|D|3
+gpu|gtx1060_6|NVIDIA GeForce GTX 1060 6GB|100|D|6
+gpu|gtx1070|NVIDIA GeForce GTX 1070|135|D|8
+gpu|gtx1070ti|NVIDIA GeForce GTX 1070 Ti|155|D|8
+gpu|gtx1080|NVIDIA GeForce GTX 1080|175|D|8
+gpu|gtx1080ti|NVIDIA GeForce GTX 1080 Ti|230|D|11
+gpu|gtx1630|NVIDIA GeForce GTX 1630|55|D|4
+gpu|gtx1650|NVIDIA GeForce GTX 1650|62|D|4
+gpu|gtx1650s|NVIDIA GeForce GTX 1650 Super|85|D|4
+gpu|gtx1660|NVIDIA GeForce GTX 1660|98|D|6
+gpu|gtx1660s|NVIDIA GeForce GTX 1660 Super|108|D|6
+gpu|gtx1660ti|NVIDIA GeForce GTX 1660 Ti|112|D|6
+gpu|rtx2060|NVIDIA GeForce RTX 2060|135|D|6
+gpu|rtx2060s|NVIDIA GeForce RTX 2060 Super|155|D|8
+gpu|rtx2070|NVIDIA GeForce RTX 2070|160|D|8
+gpu|rtx2070s|NVIDIA GeForce RTX 2070 Super|185|D|8
+gpu|rtx2080|NVIDIA GeForce RTX 2080|200|D|8
+gpu|rtx2080s|NVIDIA GeForce RTX 2080 Super|210|D|8
+gpu|rtx2080ti|NVIDIA GeForce RTX 2080 Ti|260|D|11
+gpu|rtx3050|NVIDIA GeForce RTX 3050|95|D|8
+gpu|rtx3060|NVIDIA GeForce RTX 3060|135|D|12
+gpu|rtx3060ti|NVIDIA GeForce RTX 3060 Ti|175|D|8
+gpu|rtx3070|NVIDIA GeForce RTX 3070|210|D|8
+gpu|rtx3070ti|NVIDIA GeForce RTX 3070 Ti|230|D|8
+gpu|rtx3080|NVIDIA GeForce RTX 3080|275|D|10
+gpu|rtx3080ti|NVIDIA GeForce RTX 3080 Ti|315|D|12
+gpu|rtx3090|NVIDIA GeForce RTX 3090|330|D|24
+gpu|rtx4060|NVIDIA GeForce RTX 4060|150|D|8
+gpu|rtx4060ti|NVIDIA GeForce RTX 4060 Ti|185|D|8
+gpu|rtx4070|NVIDIA GeForce RTX 4070|235|D|12
+gpu|rtx4070s|NVIDIA GeForce RTX 4070 Super|265|D|12
+gpu|rtx4070ti|NVIDIA GeForce RTX 4070 Ti|295|D|12
+gpu|rtx4080|NVIDIA GeForce RTX 4080|400|D|16
+gpu|rtx4090|NVIDIA GeForce RTX 4090|560|D|24
+gpu|rtx5060|NVIDIA GeForce RTX 5060|180|D|8
+gpu|rtx5070|NVIDIA GeForce RTX 5070|285|D|12
+gpu|rtx5080|NVIDIA GeForce RTX 5080|480|D|16
+gpu|rtx5090|NVIDIA GeForce RTX 5090|700|D|32
+gpu|hd7770|AMD Radeon HD 7770|28|D|1
+gpu|hd7850|AMD Radeon HD 7850|40|D|2
+gpu|hd7870|AMD Radeon HD 7870|55|D|2
+gpu|hd7950|AMD Radeon HD 7950|75|D|3
+gpu|r9_280x|AMD Radeon R9 280X|80|D|3
+gpu|r9_290|AMD Radeon R9 290|110|D|4
+gpu|r9_390|AMD Radeon R9 390|125|D|8
+gpu|rx550|AMD Radeon RX 550|22|D|2
+gpu|rx560|AMD Radeon RX 560|38|D|4
+gpu|rx470|AMD Radeon RX 470|80|D|4
+gpu|rx480|AMD Radeon RX 480|98|D|8
+gpu|rx570|AMD Radeon RX 570|85|D|4
+gpu|rx580|AMD Radeon RX 580|100|D|8
+gpu|rx590|AMD Radeon RX 590|110|D|8
+gpu|vega56|AMD Radeon RX Vega 56|140|D|8
+gpu|vega64|AMD Radeon RX Vega 64|165|D|8
+gpu|rx5500xt|AMD Radeon RX 5500 XT|85|D|8
+gpu|rx5600xt|AMD Radeon RX 5600 XT|135|D|6
+gpu|rx5700|AMD Radeon RX 5700|155|D|8
+gpu|rx5700xt|AMD Radeon RX 5700 XT|175|D|8
+gpu|rx6400|AMD Radeon RX 6400|55|D|4
+gpu|rx6500xt|AMD Radeon RX 6500 XT|80|D|4
+gpu|rx6600|AMD Radeon RX 6600|150|D|8
+gpu|rx6600xt|AMD Radeon RX 6600 XT|175|D|8
+gpu|rx6650xt|AMD Radeon RX 6650 XT|185|D|8
+gpu|rx6700xt|AMD Radeon RX 6700 XT|215|D|12
+gpu|rx6750xt|AMD Radeon RX 6750 XT|230|D|12
+gpu|rx6800|AMD Radeon RX 6800|285|D|16
+gpu|rx6800xt|AMD Radeon RX 6800 XT|335|D|16
+gpu|rx6900xt|AMD Radeon RX 6900 XT|365|D|16
+gpu|rx7600|AMD Radeon RX 7600|155|D|8
+gpu|rx7700xt|AMD Radeon RX 7700 XT|230|D|12
+gpu|rx7800xt|AMD Radeon RX 7800 XT|290|D|16
+gpu|rx7900gre|AMD Radeon RX 7900 GRE|330|D|16
+gpu|rx7900xt|AMD Radeon RX 7900 XT|380|D|20
+gpu|rx7900xtx|AMD Radeon RX 7900 XTX|450|D|24
+gpu|arc_a380|Intel Arc A380|40|D|6
+gpu|arc_a580|Intel Arc A580|130|D|8
+gpu|arc_a750|Intel Arc A750|150|D|8
+gpu|arc_a770|Intel Arc A770|165|D|16
+cpu|core2_e8400|Intel Core 2 Duo E8400|22
+cpu|core2_q6600|Intel Core 2 Quad Q6600|25
+cpu|ph2_x4_955|AMD Phenom II X4 955|30
+cpu|p_g4560|Intel Pentium G4560|55
+cpu|ath_200ge|AMD Athlon 200GE|55
+cpu|i5_2400|Intel Core i5-2400|45
+cpu|i5_2500k|Intel Core i5-2500K|55
+cpu|i7_2600|Intel Core i7-2600|58
+cpu|i3_4130|Intel Core i3-4130|45
+cpu|i5_3470|Intel Core i5-3470|48
+cpu|i7_3770|Intel Core i7-3770|62
+cpu|i5_4460|Intel Core i5-4460|52
+cpu|i5_4690|Intel Core i5-4690|55
+cpu|i7_4770|Intel Core i7-4770|62
+cpu|i7_4790|Intel Core i7-4790|70
+cpu|i5_6500|Intel Core i5-6500|62
+cpu|i5_6600k|Intel Core i5-6600K|68
+cpu|i7_6700|Intel Core i7-6700|72
+cpu|i5_7400|Intel Core i5-7400|68
+cpu|i7_7700|Intel Core i7-7700|82
+cpu|i3_8100|Intel Core i3-8100|75
+cpu|i5_8400|Intel Core i5-8400|90
+cpu|i7_8700|Intel Core i7-8700|105
+cpu|i7_8700k|Intel Core i7-8700K|108
+cpu|i5_9400f|Intel Core i5-9400F|90
+cpu|i7_9700k|Intel Core i7-9700K|112
+cpu|i9_9900k|Intel Core i9-9900K|125
+cpu|i3_10100|Intel Core i3-10100|85
+cpu|i5_10400|Intel Core i5-10400|98
+cpu|i5_10500|Intel Core i5-10500|100
+cpu|i7_10700|Intel Core i7-10700|118
+cpu|i5_11400|Intel Core i5-11400|112
+cpu|i3_12100|Intel Core i3-12100|120
+cpu|i5_12400|Intel Core i5-12400|135
+cpu|i5_12600k|Intel Core i5-12600K|155
+cpu|i7_12700k|Intel Core i7-12700K|175
+cpu|i9_12900k|Intel Core i9-12900K|195
+cpu|i5_13400|Intel Core i5-13400|140
+cpu|i5_13600k|Intel Core i5-13600K|190
+cpu|i7_13700k|Intel Core i7-13700K|210
+cpu|i9_13900k|Intel Core i9-13900K|235
+cpu|i5_14600k|Intel Core i5-14600K|195
+cpu|i7_14700k|Intel Core i7-14700K|220
+cpu|ultra7_265k|Intel Core Ultra 7 265K|220
+cpu|fx6300|AMD FX-6300|40
+cpu|fx8350|AMD FX-8350|50
+cpu|ryz3_1200|AMD Ryzen 3 1200|55
+cpu|ryz5_1600|AMD Ryzen 5 1600|75
+cpu|ryz5_2600|AMD Ryzen 5 2600|85
+cpu|ryz7_2700|AMD Ryzen 7 2700|95
+cpu|ryz3_3100|AMD Ryzen 3 3100|90
+cpu|ryz3_3200g|AMD Ryzen 3 3200G|80
+cpu|ryz5_3400g|AMD Ryzen 5 3400G|88
+cpu|ryz5_3600|AMD Ryzen 5 3600|115
+cpu|ryz7_3700x|AMD Ryzen 7 3700X|125
+cpu|ryz5_4600g|AMD Ryzen 5 4600G|120
+cpu|ryz5_5500|AMD Ryzen 5 5500|120
+cpu|ryz5_5600|AMD Ryzen 5 5600|140
+cpu|ryz5_5600g|AMD Ryzen 5 5600G|135
+cpu|ryz5_5600x|AMD Ryzen 5 5600X|145
+cpu|ryz7_5800x|AMD Ryzen 7 5800X|165
+cpu|ryz7_5800x3d|AMD Ryzen 7 5800X3D|200
+cpu|ryz9_5900x|AMD Ryzen 9 5900X|190
+cpu|ryz5_7600|AMD Ryzen 5 7600|175
+cpu|ryz5_7600x|AMD Ryzen 5 7600X|185
+cpu|ryz7_7700x|AMD Ryzen 7 7700X|195
+cpu|ryz7_7800x3d|AMD Ryzen 7 7800X3D|245
+cpu|ryz9_7950x|AMD Ryzen 9 7950X|225
+cpu|ryz5_8600g|AMD Ryzen 5 8600G|175
+cpu|ryz5_9600x|AMD Ryzen 5 9600X|195
+cpu|ryz7_9800x3d|AMD Ryzen 7 9800X3D|290
